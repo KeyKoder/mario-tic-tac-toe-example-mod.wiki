@@ -8,7 +8,7 @@
 
  [Hazards](Hazards)
 
- [HazardGroups](HazardGroups)
+ [Hazard Groups](Hazard-Groups)
 
 # Other
  [Having problems?](Having-Problems%3F)

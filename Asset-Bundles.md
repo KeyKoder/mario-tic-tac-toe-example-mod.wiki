@@ -1,0 +1,3 @@
+An Asset Bundle is a bunch of Unity assets packed together in a format Unity games can recognize. To add extra content to the game, you can use this method to, for example, add a particle effect to an item, or make a sprite fly across the screen as in this example's `Keyhole` hazard.
+
+To make one, i redirect you to the wonderful Unity docs ([here](https://docs.unity3d.com/Manual/AssetBundlesIntro.html) and [here](https://docs.unity3d.com/Manual/AssetBundles-Workflow.html)) about the subject, the only requirement you have is the Unity version, it has to be precisely `2020.2.2f1` which is the one the game was made with. [Here](https://unity3d.com/get-unity/download/archive)'s a link to the Unity archive, just search for `2020.2.2` and that is the version you need.

@@ -9,7 +9,7 @@ Inside, add an image named `hazard.png`, that is the image of your hazard.
 * [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
 * A copy of the game
 
-First, create a new Class Library in Visual Studio 2019 and set the Framework to `.NET Framework 4.5.2`.
+First, create a new Class Library in Visual Studio 2019 and set the Framework to `.NET Framework 4.5.2`, or if you have already create one for your mod, then skip this steps and go directly to the code below.
 
 Once it's created, add a reference to all of the game's assemblies, located at `[GAME EXECUTABLE PATH]/If Tic-Tac-Toe had Super Mario Physics_Data/Managed`.
 

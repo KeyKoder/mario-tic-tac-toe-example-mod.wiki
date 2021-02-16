@@ -1,5 +1,5 @@
 # Getting Started
- [Mod Structure](Mod Structure)
+ [Mod Structure](Mod-Structure)
 
 # Adding Content
  [Characters](Characters)

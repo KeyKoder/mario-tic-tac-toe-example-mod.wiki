@@ -16,3 +16,4 @@ BasicMod
 │   └── ItemName
 └── code.dll
 ```
+The mod can also add its own folders for its own data, such as `Generic Stuff` in this example mod.

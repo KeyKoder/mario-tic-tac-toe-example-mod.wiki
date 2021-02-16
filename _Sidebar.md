@@ -9,3 +9,6 @@
  [Hazards](Hazards)
 
  [HazardGroups](HazardGroups)
+
+# Other
+ [Having problems?](Having-Problems)

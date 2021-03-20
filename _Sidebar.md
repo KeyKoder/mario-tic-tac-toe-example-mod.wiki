@@ -14,3 +14,4 @@
 
 # Other
  [Having problems?](Having-Problems%3F)
+ [Debug Menu](Debug-Menu)
